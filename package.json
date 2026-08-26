@@ -1,0 +1,33 @@
+{
+  "name": "btw-pro",
+  "version": "1.0.1",
+  "description": "/btw 旁路问答：不打断当前会话（含流式输出中），基于当前上下文回答一个问题；答案以「旁答」命令结果行显示在主会话里，不进入主模型上下文。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "files": [
+    "lib"
+  ],
+  "author": "lzxcs",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "web-ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzxcs/btw-pro.git"
+  },
+  "homepage": "https://github.com/lzxcs/btw-pro"
+}
